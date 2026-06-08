@@ -5,7 +5,8 @@ package com.sangbas.rental;
 
 import java.util.Scanner;
 
-import com.sangbas.rental.application.UserUseCase;
+import com.sangbas.rental.application.UserUseCaseImpl;
+import com.sangbas.rental.domain.application.UserUseCase;
 import com.sangbas.rental.domain.repository.UserRepository;
 import com.sangbas.rental.infrastructure.UserRepositoryImpl;
 import com.sangbas.rental.infrastructure.database.DatabaseConnection;
@@ -19,7 +20,7 @@ public class App {
         UserRepository userRepository = new UserRepositoryImpl(dbConnection);
 
         // 2. Inisialisasi Application (Use Case), masukkan dependency dari infrastructure
-        UserUseCase userUseCase = new UserUseCase(userRepository);
+        UserUseCase userUseCase = new UserUseCaseImpl(userRepository);
 
         try ( 
             // 3. Inisialisasi Presentation (Controller), masukkan dependency dari application

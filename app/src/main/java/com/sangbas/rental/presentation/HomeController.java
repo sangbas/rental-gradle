@@ -2,7 +2,7 @@ package com.sangbas.rental.presentation;
 
 import java.util.Scanner;
 
-import com.sangbas.rental.application.UserUseCase;
+import com.sangbas.rental.domain.application.UserUseCase;
 import com.sangbas.rental.util.Config;
 
 public class HomeController {
